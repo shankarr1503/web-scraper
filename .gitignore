@@ -1,0 +1,26 @@
+﻿# Python / project files
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+env/
+venv/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# IDE/editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# User/tool temp files
+.claude/
+.git_push_info*
+.git_root_info*

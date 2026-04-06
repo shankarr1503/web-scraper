@@ -1,0 +1,23 @@
+# ── EdTech Course & Book Authoring App ──────────────────────────────────────
+# Install with:  pip install -r requirements_app.txt
+# Also requires the main project:  pip install -r ../requirements.txt
+
+# UI
+customtkinter>=5.2.2
+
+# AI (Google Gemini — new SDK)
+google-genai>=1.0.0
+
+# Grammar (wraps LanguageTool Java server – auto-downloads on first run)
+language-tool-python>=2.7.1
+
+# Export
+python-docx>=1.1.0
+reportlab>=4.2.0
+
+# Spell checking (fallback when LanguageTool unavailable)
+pyspellchecker>=0.8.1
+
+# Utilities
+Pillow>=10.0.0          # image support in PDF export
+python-dotenv>=1.0.0   # already in main requirements but listed explicitly
